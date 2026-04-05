@@ -5,6 +5,7 @@ A MATLAB-based project exploring the **Short-Time Fourier Transform (STFT)** by 
 - ⏱️ Time-Frequency Resolution Trade-off  
 - 📉 Spectral Leakage (Gibbs Phenomenon)  
 
+This project is part of a **B.Tech Computer Engineering (CVT - Complex Variables & Transforms)** coursework at MPSTME, NMIMS.
 
 ---
 
@@ -22,32 +23,30 @@ This project **breaks that assumption** and experimentally demonstrates:
 
 ## 🧠 Key Concepts
 
-### 1. Short-Time Fourier Transform (STFT)
+### Short-Time Fourier Transform (STFT)
 
 The STFT converts a time-domain signal into a time-frequency representation:
-
-
 Y(l,k) = Σ y(t) · w(t - lP) · e^(-j2πtk/T)
 
 
 ---
 
-### 2. What We Modified
+## 🔬 What We Modified
 
-#### 🔹 Frame Size
+### 🔹 Frame Size
 - Compared **10 ms vs 32 ms**
-- Shows:
+- Results:
   - 10 ms → Better time resolution  
   - 32 ms → Better frequency resolution  
 
-#### 🔹 Window Function
+### 🔹 Window Function
 - Compared:
   - Rectangular Window  
   - Hamming Window  
 
-- Shows:
+- Results:
   - Rectangular → High spectral leakage  
-  - Hamming → Smooth & cleaner output  
+  - Hamming → Cleaner output  
 
 ---
 
@@ -76,7 +75,6 @@ Y(l,k) = Σ y(t) · w(t - lP) · e^(-j2πtk/T)
 
 ---
 
-
 ---
 
 ## 🛠️ Tech Stack
@@ -86,6 +84,3 @@ Y(l,k) = Σ y(t) · w(t - lP) · e^(-j2πtk/T)
 - NOIZEUS Speech Dataset
 
 ---
-
-
-
